@@ -12,7 +12,7 @@ export default function CheckoutStepApp() {
     const isInvalid = touched && poNumber.trim() === '';
 
     return (
-        <ClayForm>
+        <div>
             <h3 className="text-dark">REPLACE FORM NAME HERE</h3>
 
             <p className="text-secondary">REPLACE INSTRUCTIONS HERE</p>
@@ -41,6 +41,6 @@ export default function CheckoutStepApp() {
                     </ClayForm.FeedbackGroup>
                 )}
             </ClayForm.Group>
-        </ClayForm>
+        </div>
     );
 }
